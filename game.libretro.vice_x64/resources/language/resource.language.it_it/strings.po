@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.vice\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-12-05 21:00i\n"
-"PO-Revision-Date: 2026-12-07 11:10+0000\n"
+"PO-Revision-Date: 2026-12-09 13:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-vice_x64/it_it/>\n"
 "Language: it_it\n"
@@ -227,7 +227,7 @@ msgstr "Richiede un'immagine cassetta TAP."
 
 msgctxt "#30157"
 msgid "100% + Mute"
-msgstr "100% + Muto"
+msgstr "100% + muto"
 
 msgctxt "#30158"
 msgid "Graphic chip audio leak emulation."
@@ -415,7 +415,7 @@ msgstr "Cambio di geometria graduale o istantaneo."
 
 msgctxt "#30205"
 msgid "'Horizontal + Vertical' & 'Maximum' removes borders completely."
-msgstr "'Orizzontale + Verticale' e 'Massimo' rimuovono i bordi completamente."
+msgstr "'Orizzontale + verticale' e 'Massimo' rimuovono i bordi completamente."
 
 msgctxt "#30206"
 msgid "Horizontal + Vertical"
@@ -1015,7 +1015,7 @@ msgstr "VICE"
 
 msgctxt "#30350"
 msgid "Gamma for the internal palette."
-msgstr "Gamma per la palette interna."
+msgstr "Gamma per la tavolozza interna."
 
 msgctxt "#30351"
 msgid "1.00"
@@ -1143,19 +1143,19 @@ msgstr "4.00"
 
 msgctxt "#30382"
 msgid "Brightness for the internal palette."
-msgstr "Luminosità per la palette interna."
+msgstr "Luminosità per la tavolozza interna."
 
 msgctxt "#30383"
 msgid "Contrast for the internal palette."
-msgstr "Contrasto per la palette interna."
+msgstr "Contrasto per la tavolozza interna."
 
 msgctxt "#30384"
 msgid "Saturation for the internal palette."
-msgstr "Saturazione per la palette interna."
+msgstr "Saturazione per la tavolozza interna."
 
 msgctxt "#30385"
 msgid "Tint for the internal palette."
-msgstr "Tinta per la palette interna."
+msgstr "Tinta per la tavolozza interna."
 
 msgctxt "#30386"
 msgid "Full restart required."
@@ -1987,7 +1987,7 @@ msgstr "Tastiera Numpad ="
 
 msgctxt "#30583"
 msgid "Keyboard Up"
-msgstr "Tastiera Su"
+msgstr "Tastiera su"
 
 msgctxt "#30584"
 msgid "Keyboard Down"
@@ -2235,27 +2235,27 @@ msgstr "Joystick fuoco 2"
 
 msgctxt "#30643"
 msgid "Joystick Fire 3"
-msgstr "Joystick Fuoco 3"
+msgstr "Joystick fuoco 3"
 
 msgctxt "#30644"
 msgid "Other Joyport Up"
-msgstr "Altra joyport Su"
+msgstr "Altra joyport su"
 
 msgctxt "#30645"
 msgid "Other Joyport Down"
-msgstr "Altra joyport Giù"
+msgstr "Altra joyport giù"
 
 msgctxt "#30646"
 msgid "Other Joyport Left"
-msgstr "Altra joyport Sinistra"
+msgstr "Altra joyport sinistra"
 
 msgctxt "#30647"
 msgid "Other Joyport Right"
-msgstr "Altra joyport Destra"
+msgstr "Altra joyport destra"
 
 msgctxt "#30648"
 msgid "Other Joyport Fire"
-msgstr "Altra joyport Fuoco"
+msgstr "Altra joyport fuoco"
 
 msgctxt "#30649"
 msgid "Mouse Slower"
@@ -2315,7 +2315,7 @@ msgstr "VKBD: preme 'Invio'. La rimappatura su tasti non da tastiera sovrascrive
 
 msgctxt "#30661"
 msgid "On-Screen Display"
-msgstr "Visualizzazione su schermo"
+msgstr "Mostra sullo schermo"
 
 msgctxt "#30662"
 msgid "Configure OSD options."
@@ -2385,35 +2385,35 @@ msgstr ""
 
 msgctxt "#30677"
 msgid "Bottom Full"
-msgstr "In basso (completo)"
+msgstr "Basso completo"
 
 msgctxt "#30678"
 msgid "Bottom Full Minimal"
-msgstr "In basso (completo minimo)"
+msgstr "Basso completo minimo"
 
 msgctxt "#30679"
 msgid "Bottom Basic"
-msgstr "In basso (base)"
+msgstr "Basso base"
 
 msgctxt "#30680"
 msgid "Bottom Basic Minimal"
-msgstr "In basso (base minimo)"
+msgstr "Basso base minimo"
 
 msgctxt "#30681"
 msgid "Top Full"
-msgstr "In alto (completo)"
+msgstr "Alto completo"
 
 msgctxt "#30682"
 msgid "Top Full Minimal"
-msgstr "In alto (completo minimo)"
+msgstr "Alto completo minimo"
 
 msgctxt "#30683"
 msgid "Top Basic"
-msgstr "In alto (base)"
+msgstr "Alto base"
 
 msgctxt "#30684"
 msgid "Top Basic Minimal"
-msgstr "In alto (base minimo)"
+msgstr "Alto base minimo"
 
 msgctxt "#30685"
 msgid "Show statusbar on startup."
@@ -2833,47 +2833,47 @@ msgstr "R3"
 
 msgctxt "#30789"
 msgid "Left Analog > Up"
-msgstr "Levetta sinistra > Su"
+msgstr "Analogico sinistro > Su"
 
 msgctxt "#30790"
 msgid "Left Analog > Down"
-msgstr "Levetta sinistra > Giù"
+msgstr "Analogico sinistro > Giù"
 
 msgctxt "#30791"
 msgid "Left Analog > Left"
-msgstr "Levetta sinistra > Sinistra"
+msgstr "Analogico sinistro > Sinistra"
 
 msgctxt "#30792"
 msgid "Left Analog > Right"
-msgstr "Levetta sinistra > Destra"
+msgstr "Analogico sinistro > Destra"
 
 msgctxt "#30793"
 msgid "Right Analog > Up"
-msgstr "Levetta destra > Su"
+msgstr "Analogico destro > Su"
 
 msgctxt "#30794"
 msgid "Right Analog > Down"
-msgstr "Levetta destra > Giù"
+msgstr "Analogico destro > Giù"
 
 msgctxt "#30795"
 msgid "Right Analog > Left"
-msgstr "Levetta destra > Sinistra"
+msgstr "Analogico destro > Sinistra"
 
 msgctxt "#30796"
 msgid "Right Analog > Right"
-msgstr "Levetta destra > Destra"
+msgstr "Analogico destro > Destra"
 
 msgctxt "#30797"
 msgid "Virtual KBD Theme"
-msgstr "Tema tastiera virtuale"
+msgstr "Tema KBD virtuale"
 
 msgctxt "#30798"
 msgid "Virtual KBD Transparency"
-msgstr "Trasparenza tastiera virtuale"
+msgstr "Trasparenza KBD virtuale"
 
 msgctxt "#30799"
 msgid "Virtual KBD Dimming"
-msgstr "Oscuramento tastiera virtuale"
+msgstr "Dimmerazione KBD virtuale"
 
 msgctxt "#30800"
 msgid "Statusbar Mode"
